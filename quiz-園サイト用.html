@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>こども性暴力防止法 確認テスト</title>
+<meta name="claude:search" content="こども性暴力防止法に関する研修の確認テストを○×形式で解く学習アプリ。分野を選んで出題し、回答のたびに正解と解説を表示し、最後に結果と間違えた問題の復習ができる。クイズ、ドリル、研修用テストに近い。">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--fg:#111827;--sub:#4b5563;--line:#e3e1da;--pri:#2f6f5e;--prifg:#fff;--ok:#1d7a46;--okbg:#e5f4ea;--ng:#b42318;--ngbg:#fdeaea;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+html,body{margin:0;background:var(--bg);color:var(--fg);font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;line-height:1.75}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+main{max-width:720px;margin:0 auto;padding:20px 16px 48px;background:var(--bg);color:var(--fg)}
+h1{font-size:1.25rem;margin:8px 0 4px}h2{font-size:1.05rem;margin:20px 0 8px}
+.sub{color:var(--sub);font-size:.88rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+label.row{display:flex;gap:10px;align-items:center;padding:10px 4px;border-bottom:1px solid var(--line);cursor:pointer}
+label.row:last-child{border:0}label.row span.c{margin-left:auto;color:var(--sub);font-size:.85rem}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--pri)}
+button{font:inherit;cursor:pointer;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--fg);padding:12px 18px}
+button.p{background:var(--pri);color:var(--prifg);border-color:var(--pri);font-weight:600}
+button:disabled{opacity:.45;cursor:default}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--pri);transition:width .25s}
+.meta{display:flex;justify-content:space-between;color:var(--sub);font-size:.85rem;margin:10px 0 6px}
+.q{font-size:1.05rem;margin:6px 0 16px}
+.ans{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ans button{font-size:2rem;padding:16px 0;line-height:1}
+.ans button.ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.ans button.ng{background:var(--ngbg);border-color:var(--ng);color:var(--ng)}
+.fb{margin-top:16px;padding:14px;border-radius:12px}.fb.ok{background:var(--okbg);color:var(--fg)}.fb.ng{background:var(--ngbg)}
+.fb b{display:block;margin-bottom:4px}.fb.ok b{color:var(--ok)}.fb.ng b{color:var(--ng)}
+.score{font-size:2.6rem;font-weight:700;text-align:center;margin:4px 0}
+.sec{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.93rem}
+.rv{border-left:4px solid var(--ng);padding:4px 0 4px 12px;margin:14px 0}
+.rv small{color:var(--sub)}.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.shot{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 18px;margin:12px 0}
+.shot h1{text-align:center;font-size:1.05rem;margin:0}.shot .dt{text-align:center;color:var(--sub);font-size:.8rem}
+.shot .sc{font-size:3rem;font-weight:700;text-align:center;line-height:1.2;margin:10px 0 0}.shot .sc small{font-size:1.1rem;color:var(--sub);font-weight:400}
+.shot .pc{text-align:center;color:var(--pri);font-weight:700;margin-bottom:10px}
+.sr{padding:7px 0;border-top:1px solid var(--line);font-size:.88rem}.sr div{display:flex;justify-content:space-between;gap:8px}.sr .bar{margin-top:4px;height:5px}
+.tip{text-align:center;color:var(--sub);font-size:.8rem;margin:8px 0}
+input[type=text]{width:100%;box-sizing:border-box;font:inherit;padding:12px;margin-top:8px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg)}
+.shot .nm{text-align:center;font-weight:600;margin-top:4px}
+a.btn{display:block;text-align:center;text-decoration:none;font-weight:600;padding:12px 18px;border-radius:12px;background:var(--pri);color:var(--prifg);margin-bottom:10px}
+</style>
+</head>
+<body><main id="app"></main>
+<script>
+const D=[{"title": "こども性暴力防止法の概要", "qs": [{"n": "Q1", "q": "こども性暴力防止法が対象とするこどもへの性暴力とは、不同意性交やわいせつな言動などであるが、盗撮は含まれない。", "a": "×", "e": "こども性暴力防止法が対象とするこどもへの性暴力とは、不同意性交に加え、わいせつな言動、盗撮などを指す。"}, {"n": "Q2", "q": "「不適切な行為」とは、行為そのものは性暴力には該当しなくとも、業務上必要な行為と言えず、その行為が継続・発展することにより性暴力につながる可能性のある行為をいい、すべての事業・業務において統一的な判断基準がある。", "a": "×", "e": "「不適切な行為」とは、行為そのものは性暴力には該当しなくとも、業務上必要な行為と言えず、その行為が継続・発展することにより性暴力につながる可能性のある行為を言う。どのような行為が「不適切な行為」に該当するかは、事業内容やこどもの特性などによって異なる。"}, {"n": "Q3", "q": "加害者側には、『少し触っただけで大したことではない』『こどもは嫌がっていなかった』という一方的な思い込みが見られることがある。これを「認知の偏り」と言う。", "a": "○", "e": ""}, {"n": "Q4", "q": "学校や認可保育所、認定こども園などを設置する事業者を「学校設置者等」といい、公立の事業者のみ法の対象となり、私立の事業者は対象外である。また、放課後児童クラブや学習塾など、義務対象以外でこどもに教育・保育などを提供する民間の事業者は、法の対象とはならない。", "a": "×", "e": "学校や認可保育所、認定こども園などを設置する事業者を「学校設置者等」といい、公立、私立を問わず全ての事業者が法の対象となる。また、放課後児童クラブや学習塾など、義務対象以外でこどもに教育・保育などを提供する事業者を「民間教育保育等事業者」といい、こども家庭庁に申請し認められた場合に法の対象となる。"}, {"n": "Q5", "q": "法の対象となった事業者には「安全確保措置」と「情報管理措置」に取り組むことが求められる。", "a": "○", "e": ""}, {"n": "Q6", "q": "こどもの安全を守るために事業者が行う必要がある「安全確保措置」には、未然防止のためのルールの整備や従事者への研修の実施、早期発見のための相談窓口の設置や、性暴力が疑われる際の調査、被害にあったこどもの保護・支援などが含まれる。", "a": "○", "e": ""}, {"n": "Q7", "q": "不同意性交、不同意わいせつ、児童買春、児童ポルノ所持、盗撮といった特定性犯罪は、大人に対して行われた場合は、犯罪事実確認の対象にならない。", "a": "×", "e": "犯罪事実確認の対象となる「特定性犯罪」とは、不同意性交、不同意わいせつ、児童買春、児童ポルノ所持、盗撮などのこども性暴力防止法で定める一般的な性犯罪を指し、これらの犯罪が大人に対して行われた場合も、犯罪事実確認の対象になる。"}]}, {"title": "性暴力発生防止に関する基礎", "qs": [{"n": "Q1", "q": "被害者の側から見たこどもへの性暴力の特性として、「深刻さ」、「相談のしづらさ」、「発見のしづらさ」がある。", "a": "○", "e": ""}, {"n": "Q2", "q": "こどもは、話しても大丈夫という安心感がないと、被害を打ち明けることができないことがある。そのため、被害を打ち明ける前に、保護者や友人、先生やコーチなどの身近な大人に対し、誰が批判をせずに受け止めてくれるかを、日常の会話の中で探ることがある。", "a": "○", "e": ""}, {"n": "Q3", "q": "性暴力の加害者には、「少し触っただけだ」、「実はこどもも喜んでいる」「これだけ頑張っているから見返りを求めてもよいはずだ」などのいわゆる「思考の誤り」「認知の偏り」と呼ばれる一方的な思い込みや、自己中心的な考えが見られる。", "a": "○", "e": ""}, {"n": "Q4", "q": "性暴力の加害者は、こどもを手なずけ、信頼関係を醸成し、こどもの心情や行動を操作して性暴力に及ぶことがある。これを「性的グルーミング」と呼ぶ。", "a": "○", "e": ""}, {"n": "Q5", "q": "環境面から見た性暴力の特性として、①指導などを通じて支配的・優越的立場に立つ「支配性」、②業務の中で繰り返しこどもと接する「継続性」、③保護者などの目が届かない「閉鎖性」がある。教育・保育などの場では、支配性、継続性、閉鎖性のある環境は成立しにくいが、「性暴力はどこでも起こり得るものだ」との意識を持って、未然防止や早期把握に努める必要がある。", "a": "×", "e": "環境面から見た性暴力の特性として、①指導などを通じて強い立場に立つ「支配性」、②業務の中で繰り返しこどもと接する「継続性」、③保護者などの目が届かない「閉鎖性」がある。教育・保育などの場では、支配性、継続性、閉鎖性のある環境が成立しやすいため、「性暴力はどこでも起こり得るものだ」との意識を持って、未然防止や早期把握に努める必要がある。"}, {"n": "Q6", "q": "すべてのこどもは生まれながらに権利を持っている。こどもの権利条約では、①差別がないこと、②命を守られ成長できること、③こどもにとって最もよいこと、④意見を表明し参加できること、の４つを基本原則として定めている。", "a": "○", "e": ""}, {"n": "Q7", "q": "こどもが望んだと主張して性暴力を正当化することは、こどもの意見を尊重することにも、こどもの権利を守ることにもならない。こどもには、性的行為に適切に同意する能力が十分に備わっているとは言えないことを理解する必要がある。", "a": "○", "e": ""}, {"n": "Q8", "q": "こども性暴力防止法の対象となるこどもへの性暴力とは、不同意性交やわいせつな言動などを指すが、盗撮は含まれない。", "a": "×", "e": "こども性暴力防止法の対象となるこどもへの性暴力とは、不同意性交に加え、わいせつな言動、盗撮などを指す。"}, {"n": "Q9", "q": "「不適切な行為」とは、行為そのものは性暴力には該当しなくとも、業務上必要な行為と言えず、その行為が継続・発展することにより性暴力につながる可能性のある行為をいい、すべての事業・業務において統一的な判断基準がある。", "a": "×", "e": "「不適切な行為」とは、行為そのものは性暴力には該当しなくとも、業務上必要な行為と言えず、その行為が継続・発展することにより性暴力につながる可能性のある行為を言う。どのような行為が「不適切な行為」に該当するかは、事業内容やこどもの特性などによって異なる。"}, {"n": "Q10", "q": "不適切な行為は事業内容やこどもの特性などによって異なるため、どういった行為がそれぞれの事業に照らして不適切な行為に当たるのかについて、従事者とよくコミュニケーションをとりながら、過度な委縮につながらないようにルール設定をすることが重要である。また、事業者内で定めた不適切な行為について、従事者には周知する必要があるが、こどもや保護者に対しての周知は不要である。", "a": "×", "e": "不適切な行為は事業内容やこどもの特性などによって異なるため、どういった行為がそれぞれの事業に照らして不適切な行為に当たるのかについて、従事者とよくコミュニケーションをとりながら、過度な委縮につながらないようにルール設定をすることが重要である。また、事業者内で定めた不適切な行為について、従事者だけでなく、こどもや保護者に対しても周知を行う必要がある。"}]}, {"title": "安全確保措置①　早期発見のための取組", "qs": [{"n": "Q1", "q": "こども性暴力防止法における安全確保措置とは、性暴力を未然に防止し、性暴力が発生した場合は早期に発見するとともに、事実関係の調査を行い、被害にあったこどもの保護・支援や、更なる性暴力の防止につなげる取組を言う。", "a": "○", "e": ""}, {"n": "Q2", "q": "性暴力の未然防止の取組としては、服務規律などの整備・周知、施設・事業所環境の整備、従事者への研修などがあり、早期発見の取組としては、日常観察、面談・アンケート、相談体制の整備などがある。", "a": "○", "e": ""}, {"n": "Q3", "q": "性暴力の訴えがあった場合や、「最近様子がおかしい」といった気付きがある場合は、あらかじめ決められたルールに則って、迅速に報告・共有し、対応する。", "a": "○", "e": ""}, {"n": "Q4", "q": "性暴力の被害にあったこどもには、心身にさまざまな反応が見られる場合があり、日頃から、こどもの心身・行動に変化がないかを観察し、小さな変化や SOS 信号を見逃さないことが重要であるが、日常的な観察は、事業者の義務ではない。", "a": "×", "e": "性暴力の被害にあったこどもには、心身にさまざまな反応が見られる場合があり、日頃から、こどもの心身・行動に変化がないかを観察する中で、小さな変化や SOS 信号を見逃さないことが重要である。このため、こども性暴力防止法では、事業者に、こどもに対して日常的な観察を行うことを義務付けている。"}, {"n": "Q5", "q": "日常的な観察において気を付けるべきこどもの変化には、「からだの変化」として、腹痛や頭痛、不眠など、「こころの変化」として、元気がない、情緒不安定、落ち着きのなさなど、「行動の変化」として、人と接したがらない、人との距離が過度に近い、反抗的になる、自傷行為、他人への攻撃的な言動などがある。", "a": "○", "e": ""}, {"n": "Q6", "q": "こどもの変化に気付いたときは、こども本人に「最近どう？」「元気がないみたいだけど」「ちょっとイライラしているように見えるけど」といった声掛けをして対話につなげる。被害にあったこどもは、自らの相談を批判せずに受け止めてくれるかを会話の中で探る場合がある。すぐには被害を打ち明けられないことも多いため、継続的な対応を行うことが有効である。", "a": "○", "e": ""}, {"n": "Q7", "q": "こどもとの対話の際、「誰かから嫌なことされてない？」「触られたりしなかった？」「◯◯先生のこと、どう思う？」などと具体的な内容を含む質問をするとよい。", "a": "×", "e": "こどもとの対話の際、「誰かから嫌なことされてない？」「触られたりしなかった？」「◯◯先生のこと、どう思う？」などと具体的な内容を含む問いは、暗示や誘導となってしまう可能性があるため、聞かない。"}, {"n": "Q8", "q": "こどもや保護者が性暴力の被害や悩みを相談しやすい工夫をすることは重要であり、こども性暴力防止法では、事業者に対して、相談窓口を設置することや、その周知をすることを義務付けている。", "a": "○", "e": ""}, {"n": "Q9", "q": "従事者によるこどもへの性暴力や、不適切な行為の疑いなどを認識した際には、直ちに報告し、組織的な対応につなげることが重要である。自分一人で抱え込むことなく、事業者のルールに則って適切に報告する。", "a": "○", "e": ""}, {"n": "Q10", "q": "こども性暴力防止法では、事業者に対し、報告ルールの設定と報告後の対応ルールの設定を義務付けているが、対応チームに所属していない従事者は、職場において、どのようなルールとなっているか日頃から確認しておく必要はない。", "a": "×", "e": "こども性暴力防止法では、事業者に対し、報告ルールの設定と報告後の対応ルールの設定を義務付けているので、職場において、どのようなルールとなっているか日頃から確認しておく。"}]}, {"title": "安全確保措置②　疑いを把握した従事者の初期対応", "qs": [{"n": "Q1", "q": "こどもから被害について打ち明けられたら、まずは安心できる場所を確保し、可能であれば、録音の用意や筆記役の同席など、記録をとる準備を行う。", "a": "○", "e": ""}, {"n": "Q2", "q": "はじめに被害を打ち明けられた時の聴き取りでは、聴き取る内容は最小限にして、こどもが自発的に打ち明けた内容だけ聴き取り、それ以上はこちらから尋ねない。聞き取る内容は、「誰が」「何をした」だけでなく、「なぜ」「いつ」「何回」を聴き取る。", "a": "×", "e": "はじめに被害を打ち明けられた時の聴き取りでは、聴き取る内容は最小限にして、こどもが自発的に打ち明けた内容だけ聴き取り、それ以上はこちらから尋ねない。「誰が」「何をした」かが分かれば十分であり、「なぜ」「いつ」「何回」はこどもにとって答えるのが難しいためこちらから尋ねることは避ける。"}, {"n": "Q3", "q": "被害にあったこどもに、何度も話を聴いたり、誘導するような質問をしたりすると、質問に含まれる情報やあとから聞いた情報を、自分の考えや体験と思い込んでしまうことがある。このようにして本来の体験の記憶が変わってしまうことを「記憶の汚染」と言う。記憶の汚染は、記憶能力が発達段階にある幼少期などにおいて生じやすいとされているが、年齢が高くても、状況によっては記憶があいまいになり、記憶が変わってしまう場合もある。", "a": "○", "e": ""}, {"n": "Q4", "q": "被害について聴き取るときに、こどもが話していないのに「〇〇先生がやったの？」「〇〇を触られていない？」と尋ねたり、こどもが「触られた」と言っていないのに「どこを触られた」「いつ触られた」と尋ねたりする​など、誘導するような問いかけをすることが「記憶の汚染」につながる。そのため、こどもが自発的に話す内容以上を聴き取ろうとしてはいけない。また、こどもが使った言葉だけを使うようにし、「当たった」と言ったのを「触られたんだね」と言い換えたり、「それはいやだったね」「怖いことをされたんだね」と、こどもが使っていない言葉でコメントしたりしてはいけない。", "a": "○", "e": ""}, {"n": "Q5", "q": "性暴力を打ち明けられた際、基本的には、被害者には非がないと伝えることが大切だが、もし、こどもが自分を責めている様子が見られたときには、こどもにも反省すべき点があったか一緒に考える。また、聴き取りの最後には「話してくれてありがとう」と伝える。", "a": "×", "e": "性暴力を打ち明けられた際、どのような場合であっても、被害者には非がないと伝えることが大切であり、もし、こどもが自分を責めている様子が見られたときには、「あなたは悪くない」「あなたに落ち度も責任もない」と伝える。また、聴き取りの最後には「話してくれてありがとう」と伝える。"}, {"n": "Q6", "q": "聴き取りの内容は、正確に記録を残すことが重要である。可能であれば、本人の同意のもと、本人に負担感がないか十分に確認した上で、録音することも検討する。録音が難しい場合、可能であれば筆記役の同席を求め、こどもや聴き取りを行った人が何と言ったか、使った表現や言葉をそのまま記録に残す。", "a": "○", "e": ""}, {"n": "Q7", "q": "こどもから聴き取った内容について、組織内、家族や関係機関に情報共有することについて、こども本人に伝えるが、「誰にも言わないで」と言われたら、秘密は守ると約束する。", "a": "×", "e": "こどもから聴き取った内容について組織内、家族や関係機関に情報共有することについて、こども本人に伝える。「誰にも言わないで」と言われたら、あなたを守るために、チームで対応する必要があり、秘密にはしておけないことを丁寧に説明し、何が不安なのかについて聴き取って、不安を解消できる方法を一緒に考える。"}, {"n": "Q8", "q": "性暴力を認識した場合には、それが疑いの段階であっても重く受け止め、聴き取った事実関係を正確に記録に起こすが、管理者への報告を急ぐ必要はない。", "a": "×", "e": "性暴力を認識した場合には、それが疑いの段階であっても重く受け止め、聴き取った事実関係を正確に記録に起こし、可能な限り早急に、遅くともその日のうちに管理者に報告し、対応について相談する。"}]}, {"title": "安全確保措置③　疑いの報告後の組織的な対応", "qs": [{"n": "Q1", "q": "性暴力の疑いが生じた場合、被害にあったこどもと、加害が疑われる従事者の接触回避は、事実の確認が取れた後に行えばよい。", "a": "×", "e": "性暴力の疑いが生じた場合、事実の確認がとれるまでの間を含めて、被害にあったこどもと、加害が疑われる従事者が接触しないようにすることは、こどもの安全確保のために非常に重要である。"}, {"n": "Q2", "q": "こども性暴力防止法では、従事者による性暴力の疑いを認めるとき、その事実の有無と内容について調査を行うことが事業者に義務付けられている。", "a": "○", "e": ""}, {"n": "Q3", "q": "性暴力の被害が疑われる場合は、まずは事業者内のみで事実確認を行い、その結果を踏まえて、警察への通報や相談を行う。", "a": "×", "e": "性暴力の被害が疑われる場合、犯罪が疑われる場合は、こどもへの聴き取りは必要最小限にとどめ、速やかに警察に通報や相談を行う。判断に迷う場合にも、そうした状況にあることを含めて、警察に相談することを第一に検討する。"}, {"n": "Q4", "q": "こども性暴力防止法では、従事者による性暴力が行われたと認めるとき、被害を受けたこどもの保護・支援のための措置を行うことを事業者に義務付けている。", "a": "○", "e": ""}, {"n": "Q5", "q": "こどものプライバシーを保護し、二次被害を防止するため、他のこどもや保護者に対して一定の説明が必要な場合であっても、うわさが発生したり、うわさが拡がったりしないように対策を講じることが必要である。", "a": "○", "e": ""}]}, {"title": "犯罪事実確認", "qs": [{"n": "Q1", "q": "犯罪事実確認とは、事業者が対象となる従事者の性犯罪歴の有無について、こども家庭庁を通じて確認することをいう。こども家庭庁が交付する犯罪事実確認書の申請手続は、事業者において行うので、従事者がしなければならない手続は無い。", "a": "×", "e": "犯罪事実確認とは、性暴力の防止のため、事業者が対象となる従事者の性犯罪歴について、こども家庭庁を通じて確認する取組を指し、こどもと接する業務に従事する全ての従事者が対象となる。申請に当たっては、事業者からこども家庭庁へ申請手続きを行うが、従事者もこれまでのすべての戸籍・除籍の提出が必要である。"}, {"n": "Q2", "q": "犯罪事実確認の手続は、原則として、新たにこども性暴力防止法の施行のために開発されるこまもろうシステム上で行う。", "a": "○", "e": ""}, {"n": "Q3", "q": "従事者から戸籍が提出されず、犯罪事実確認が行えない場合には、その従事者はこどもと接する業務に就くことができない。", "a": "○", "e": ""}, {"n": "Q4", "q": "新規採用・異動などにより新たに対象業務に従事する場合は、従事開始前に犯罪事実確認を終えておく必要がある。", "a": "○", "e": ""}, {"n": "Q5", "q": "義務対象事業者において、法施行時に対象業務に従事・内定している人については、施行の日から3年以内に犯罪事実確認を行うことが必要である。\n認定事業者において、認定時に対象業務に従事・内定している人については、認定の日から１年以内に犯罪事実確認を行うことが必要である。", "a": "○", "e": ""}, {"n": "Q6", "q": "従事者が対象業務に継続して従事している場合、一度犯罪事実確認を行っていれば、従事期間にかかわらず再度確認をする必要はない。", "a": "×", "e": "犯罪事実確認を行った従事者が対象業務に継続して従事している場合、5年ごとに改めて犯罪事実確認を実施することが必要である。"}, {"n": "Q7", "q": "「いとま特例」が適用され、犯罪事実確認前に従事する場合は、原則として、こどもと一対一にならないことが必要である。", "a": "○", "e": ""}, {"n": "Q8", "q": "性犯罪歴があると認められる場合、事業者に犯罪事実確認書を交付する前に従事者に通知が行われる。誤って性犯罪歴ありとされている場合は、通知を受けた日から２週間以内に従事者本人から訂正請求をすることができる。", "a": "○", "e": ""}]}, {"title": "防止措置", "qs": [{"n": "Q1", "q": "防止措置とは、事業者が、従事者によって性暴力が行われるおそれがあると認めるときに、その従事者をこどもと接する業務に就かせないなど、性暴力を防止するために講じなければならない措置をいう。", "a": "○", "e": ""}, {"n": "Q2", "q": "こどもやその保護者から被害の申出があった場合も、まずは調査を行い、その後にこどもと加害が疑われる従事者の接触回避を行う。", "a": "×", "e": "こどもやその保護者から被害の申出があった場合は、調査などの前に、「おそれ」ありと判断し、まずこどもと加害が疑われる従事者の接触回避を行う。"}, {"n": "Q3", "q": "犯罪事実確認の結果、性犯罪歴があったとき、調査などの結果、性暴力や重大な不適切な行為が行われたと合理的に判断されるときには、原則としてこどもと接する業務に就くことができない。", "a": "○", "e": ""}, {"n": "Q4", "q": "不適切な行為が行われたと合理的に判断され、それが初回かつ比較的軽微なものであるような場合、事業者は、まずはそのような行為を繰り返さないように指導を行い、研修を受講させ、注意深くその後の経過観察を行うことが考えられる。指導したにも関わらず同様の行為を繰り返す場合には、より厳格な対応（こどもと接する業務に従事させない）を行う。", "a": "○", "e": ""}]}, {"title": "情報管理措置", "qs": [{"n": "Q1", "q": "従事者の性犯罪歴に関する情報が漏えいした場合、深刻な人権侵害につながる可能性があるため、情報管理は決して軽視してはならず、厳格に行うことが求められる。", "a": "○", "e": ""}, {"n": "Q2", "q": "こども性暴力防止法において情報管理の対象となる「性犯罪歴の記録」とは、こども家庭庁から交付される犯罪事実確認書や、犯罪事実確認書に記載された情報を転記したものを指す。", "a": "○", "e": ""}, {"n": "Q3", "q": "性犯罪歴がない旨の情報は「性犯罪歴の記録」に該当せず、情報管理の対象とならない。", "a": "×", "e": "性犯罪歴がない旨の情報も「性犯罪歴の記録」に該当するため、情報管理の対象となる。"}, {"n": "Q4", "q": "事業者には、安全に性犯罪歴の記録を管理する方策や、情報の漏えいなどが発生した場合の対応の手順、報告・連絡体制を定めた「情報管理規程」を策定することが求められる。", "a": "○", "e": ""}, {"n": "Q5", "q": "情報漏えいの可能性に気づいた場合、組織で定められた情報管理規程に基づいた速やかな報告と対応を行う必要がある。そのため、漏えい時に、誰に、どのような手順で報告するかを知っておくことが重要である。", "a": "○", "e": ""}, {"n": "Q6", "q": "性犯罪歴に関する情報を第三者に教えたり、提供したりすることは許されないが、保護者から問い合わせがあった場合、その保護者のみであれば提供することができる。", "a": "×", "e": "性犯罪歴に関する情報を第三者に教えたり、提供したりすることは許されない。職場内、保護者、親しい友人や家族に口外したり、匿名であってもSNSなどに投稿したりしてはならない。また、退職後にも情報を漏らすことは許されない。"}, {"n": "Q7", "q": "情報管理措置に関する規定に故意に違反した場合は、その違反行為を行った従事者個人に、罰則が科される。また、従事者個人に対する名誉毀損などに当たり、民事上の損害賠償につながるおそれもある。", "a": "○", "e": ""}]}];
+const ENDPOINT='https://script.google.com/macros/s/AKfycbxNEdH_pzsETmHOQ9pmca5zcVqn9bdjqnE0WkUoZDoDEJr94GqIkN-6q2dYGISTKYKiSw/exec';
+const app=document.getElementById('app');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let S={name:'',sel:D.map(()=>true),shuffle:false,list:[],i:0,ans:[],done:false};
+const total=()=>D.reduce((n,s,k)=>n+(S.sel[k]?s.qs.length:0),0);
+function home(){
+ app.innerHTML=`<h1>こども性暴力防止法に関する研修　確認テスト</h1>
+ <p class="sub">受講内容の振り返りと、知識の定着を確認するためのテストです。各問題の文章が正しければ○、誤りなら×を選んでください。</p>
+ <div class="card"><b>出題する分野</b><div style="margin-top:6px">`+D.map((s,k)=>`<label class="row"><input type="checkbox" data-k="${k}" ${S.sel[k]?'checked':''}>${esc(s.title)}<span class="c">${s.qs.length}問</span></label>`).join('')+`</div></div>
+ <div class="card"><label for="nm"><b>氏名</b></label><span class="sub">（必須・結果の送付に使います）</span><input id="nm" type="text" autocomplete="name" placeholder="例：吉川 花子" value="${esc(S.name)}"></div>
+ <label class="row card"><input type="checkbox" id="sh" ${S.shuffle?'checked':''}>問題の順番をシャッフルする</label>
+ <button class="p" id="go" style="width:100%" ${total()&&S.name.trim()?'':'disabled'}>テストを始める（${total()}問）</button>`;
+ app.querySelectorAll('[data-k]').forEach(e=>e.onchange=()=>{S.sel[e.dataset.k]=e.checked;home()});
+ document.getElementById('sh').onchange=e=>{S.shuffle=e.target.checked};
+ document.getElementById('nm').oninput=e=>{S.name=e.target.value;document.getElementById('go').disabled=!(total()&&S.name.trim())};
+ document.getElementById('go').onclick=()=>{
+  let l=[];D.forEach((s,k)=>{if(S.sel[k])s.qs.forEach(q=>l.push({...q,sec:s.title}))});
+  start(l)};
+}
+function start(l){
+ if(S.shuffle)l=[...l].sort(()=>Math.random()-.5);
+ S.list=l;S.i=0;S.ans=[];S.done=false;cur='quiz';setHash('');quiz();scrollTo(0,0);
+}
+function quiz(){
+ const q=S.list[S.i],n=S.list.length,a=S.ans[S.i];
+ const cls=v=>!a?'':(v===q.a?'ok':(a===v?'ng':''));
+ app.innerHTML=`<div class="meta"><span>${esc(q.sec)}</span><span>${S.i+1} / ${n}</span></div>
+ <div class="bar"><i style="width:${(S.i+(a?1:0))/n*100}%"></i></div>
+ <div class="card"><div class="sub">${esc(q.n)}</div><p class="q">${esc(q.q)}</p>
+ <div class="ans"><button data-v="○" class="${cls('○')}" ${a?'disabled':''} aria-label="○">○</button><button data-v="×" class="${cls('×')}" ${a?'disabled':''} aria-label="×">×</button></div>
+ ${a?`<div class="fb ${a===q.a?'ok':'ng'}"><b>${a===q.a?'正解です':'不正解です（正解：'+q.a+'）'}</b>${q.e?esc(q.e):'この記述は正しい内容です。'}</div>
+ <div class="btns"><button class="p" id="nx">${S.i+1<n?'次の問題へ':'結果を見る'}</button></div>`:''}</div>`;
+ app.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{S.ans[S.i]=b.dataset.v;quiz()});
+ const nx=document.getElementById('nx');
+ if(nx)nx.onclick=()=>{if(S.i+1<n){S.i++;quiz();scrollTo(0,0)}else{S.done=true;go('result')}};
+}
+function stats(){
+ const n=S.list.length,ok=S.list.filter((q,i)=>S.ans[i]===q.a).length;
+ const bad=S.list.map((q,i)=>({q,i})).filter(o=>S.ans[o.i]!==o.q.a);
+ const by={};S.list.forEach((q,i)=>{const r=by[q.sec]=by[q.sec]||[0,0];r[1]++;if(S.ans[i]===q.a)r[0]++});
+ return{n,ok,bad,by};
+}
+function result(){
+ const {n,ok,bad,by}=stats(),d=new Date().toLocaleDateString('ja-JP',{year:'numeric',month:'long',day:'numeric'});
+ app.innerHTML=`<div class="shot"><h1>こども性暴力防止法に関する研修<br>確認テスト　結果</h1><div class="dt">${d}</div><div class="nm">氏名：${esc(S.name.trim())}</div>
+ <div class="sc">${ok}<small> / ${n} 問正解</small></div><div class="pc">正答率 ${Math.round(ok/n*100)}%${bad.length?'':'　全問正解'}</div>`
+ +Object.entries(by).map(([k,v])=>`<div class="sr"><div><span>${esc(k)}</span><span>${v[0]} / ${v[1]}</span></div><div class="bar"><i style="width:${v[0]/v[1]*100}%"></i></div></div>`).join('')+`</div>
+ <p class="tip">この画面をスクリーンショットで保存できます</p>
+ <div class="card"><b>結果の送付</b>${ENDPOINT?'<p class="sub" style="margin:4px 0 10px">下の「結果を送信する」を押すと、氏名と結果が園へ送信されます。「送信しました」と表示されたことを確認してください。</p><button class="p" id="sd" style="width:100%;margin-bottom:12px">結果を送信する</button><p class="sub" id="sdm" style="margin:0 0 12px"></p><p class="sub" style="margin:0 0 8px">うまく送信できない場合は、次の方法で送ってください。</p>':''}<p class="sub" style="margin:4px 0 10px">下のボタンを押すとメールアプリが開き、宛先（info@y-tsubasa.com）と氏名・結果が入力された状態になります。内容を確認して送信してください。メールアプリが開かない場合は「結果をコピー」を押し、メールに貼り付けて送ってください。</p><a id="ml" class="btn" target="_blank" rel="noopener">結果をメールで送る</a><button id="cp" style="width:100%">結果をコピー</button><p class="sub" id="cpm" style="margin:8px 0 0"></p></div>
+ <div class="btns" style="flex-direction:column">${bad.length?`<button class="p" id="rv">間違えた問題と解説を見る（${bad.length}問）</button>`:''}<button id="ag">もう一度（同じ範囲）</button><button id="hm">分野選択に戻る</button></div>`;
+ scrollTo(0,0);
+ const rv=document.getElementById('rv');if(rv)rv.onclick=()=>go('review');
+ const nmv=S.name.trim(),subj='【確認テスト結果】'+nmv;
+ const body=`氏名：${nmv}\n実施日：${d}\n点数：${ok} / ${n}問（正答率 ${Math.round(ok/n*100)}%）\n\n【分野ごとの結果】\n`+Object.entries(by).map(([k,v])=>`${k}：${v[0]} / ${v[1]}`).join('\n')+`\n\n【間違えた問題】\n`+(bad.length?bad.map(o=>`${o.q.sec} ${o.q.n}（回答${S.ans[o.i]}／正解${o.q.a}）`).join('\n'):'なし（全問正解）');
+ document.getElementById('ml').href='mailto:info@y-tsubasa.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+ const sd=document.getElementById('sd');
+ if(sd)sd.onclick=async()=>{const m=document.getElementById('sdm');sd.disabled=true;m.textContent='送信中です…';
+  try{const r=await fetch(ENDPOINT,{method:'POST',body:JSON.stringify({name:nmv,date:d,score:ok,total:n,rate:Math.round(ok/n*100)+'%',wrong:bad.map(o=>o.q.sec+' '+o.q.n).join(' / '),body:body})});
+   const j=await r.json();if(!j.ok)throw 0;m.textContent='送信しました。ありがとうございました。';sd.textContent='送信済み'}
+  catch(e){m.textContent='送信できませんでした。通信状況を確認して、もう一度お試しください。それでも送れない場合は、下の方法で送ってください。';sd.disabled=false}};
+ document.getElementById('cp').onclick=()=>{const ta=document.createElement('textarea');ta.value='宛先：info@y-tsubasa.com\n件名：'+subj+'\n\n'+body;ta.style.cssText='position:fixed;opacity:0';document.body.appendChild(ta);ta.select();let c=false;try{c=document.execCommand('copy')}catch(e){}ta.remove();document.getElementById('cpm').textContent=c?'コピーしました。メールに貼り付けて送ってください。':'コピーできませんでした。結果画面のスクリーンショットを添えて送ってください。'};
+ document.getElementById('ag').onclick=()=>start(S.list);
+ document.getElementById('hm').onclick=()=>{S.done=false;go('home')};
+}
+function review(){
+ const {bad}=stats();
+ app.innerHTML=`<h1>間違えた問題と解説（${bad.length}問）</h1><div class="btns" style="margin:8px 0 0"><button class="p" id="rt">間違えた問題だけやり直す</button><button id="bk">結果に戻る</button></div>`
+ +bad.map(o=>`<div class="rv"><small>${esc(o.q.sec)}　${esc(o.q.n)}</small><div>${esc(o.q.q)}</div><div><b style="color:var(--ng)">あなたの回答：${S.ans[o.i]}</b>　<b style="color:var(--ok)">正解：${o.q.a}</b></div><div class="sub">${esc(o.q.e)}</div></div>`).join('')
+ +`<div class="btns"><button class="p" id="rt2">間違えた問題だけやり直す</button><button id="hm">分野選択に戻る</button></div>`;
+ scrollTo(0,0);
+ const rt=()=>start(bad.map(o=>o.q));
+ document.getElementById('rt').onclick=rt;document.getElementById('rt2').onclick=rt;
+ document.getElementById('bk').onclick=()=>go('result');
+ document.getElementById('hm').onclick=()=>{S.done=false;go('home')};
+}
+let cur='home',muted=false;
+function setHash(h){if(location.hash===(h?'#'+h:'')||(!h&&!location.hash))return;muted=true;location.hash=h}
+function show(v){
+ if(!S.done&&(v==='result'||v==='review'))v='home';
+ cur=v;v==='result'?result():v==='review'?review():home();
+}
+function go(v){setHash(v==='home'?'':v);show(v)}
+addEventListener('hashchange',()=>{if(muted){muted=false;return}show(location.hash.slice(1)||'home')});
+if(location.hash)location.hash='';
+home();
+</script></body></html>
